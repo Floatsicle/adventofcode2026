@@ -13,5 +13,6 @@ for i, num in enumerate(nums):
         num_dict[num]+=1
 
 ranked = sorted(num_dict, key=num_dict.get, reverse=False)
-
+rr = sorted(num_dict, key=num_dict.get, reverse=True)
 print(ranked[0]*ranked[1]*ranked[2])
+print(rr[0]*rr[1]*rr[2])
